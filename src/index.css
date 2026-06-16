@@ -1,0 +1,12 @@
+@import "tailwindcss";
+/* Anda tetap bisa memasukkan CSS custom atau library lain di bawahnya */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc;
+}
+
+@import "maplibre-gl/dist/maplibre-gl.css";
